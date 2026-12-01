@@ -1,0 +1,837 @@
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FAFAFA; 
+}
+
+.header {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 15px 7%;
+}
+
+.logo img {
+    width: 50px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.menu {
+    width: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 4px;
+}
+
+.menu-line {
+    width: 30px;
+    height: 4px;
+    background-color: #000000;
+}
+
+.continer{
+    width: 100%;
+    min-height: calc(100vh - 100px);
+    display: flex;
+    align-items: center;
+    padding: 0 6.1%;
+}
+
+.left-content {
+    width: 40%;
+    position: relative;
+}
+
+
+.main-heading h1 {
+    font-size: clamp(55px, 7vw, 120px);
+    margin-bottom: 42px;
+}
+
+.description p {
+    font-size: 23px;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+.description b {
+    font-weight: 700;
+}
+
+.button-container {
+    margin-top: 42px;
+}
+
+.watch-button {
+    display: inline-block;
+    width: 290px;
+    padding: 18px 20px;
+    background-color: #d7083c;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 20px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.watch-button:hover {
+    background-color: #a9002c;
+    transform: translateY(3px);
+}
+
+.right-content {
+    width: 57%;
+    height: 650px;
+    position: relative;
+}
+
+.watch {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.watch img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.watch-right {
+    width: 700px;
+    height: 300px;
+    left: 0;
+    top: 30%;
+}
+
+.watch {
+    animation: watchmove 3s ease-in-out infinite alternate;
+}
+
+ @keyframes watchmove {
+    from {
+        transform: translateY(-20px);
+    }
+
+    to {
+        transform: translateY(20px);
+    }
+}
+
+.page2-section {
+  background: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+.page2-image{
+  animation:move 3s
+}
+@keyframes move {
+  from{
+    transform: translateX(-200px);
+  }
+  to{
+    transform: translateX(0px);
+  }
+  
+}
+
+.page2-image {
+  flex: 0 0 58%;
+  max-width: 58%;
+}
+
+.page2-image img {
+  width: 100%;
+  display: block;
+}
+.page2-content{
+  animation: movecontent 3s;
+}
+@keyframes movecontent {
+   from{
+    transform: translateY(100px);
+   }
+   to{
+    transform: translateY(0px);
+   }
+  
+}
+
+.page2-content {
+  flex: 1;
+  padding: 0 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.page2-content .apple-logo {
+  width: 90px;
+  margin-bottom: 20px;
+}
+
+.page2-content h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.page2-content ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.page2-content ul li {
+  font-size: 16px;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+
+.page2-rings {
+  position: absolute;
+  right: -140px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 400px;
+  opacity: 1;
+}
+
+.page3-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 60px;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+ 
+.page3-text {
+  max-width: 500px;
+}
+ 
+.page3-heading-box {
+  background: #f0f0f0;
+  display: inline-block;
+  padding: 24px 30px;
+  margin-bottom: 28px;
+}
+ 
+.page3-heading-box h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+ 
+.page3-text p {
+  font-size: 22px;
+  line-height: 1.5;
+  margin-bottom: 30px;
+  color: #1d1d1f;
+  letter-spacing: 1px;
+}
+ 
+.page3-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  flex: 1;
+  min-width: 320px;
+  max-width: 620px;
+}
+ 
+.page3-grid img {
+  width: 100%; 
+  transform: translateX(-150px);
+}
+.button-watch {
+    margin-top: 42px;
+}
+
+.button-2 {
+    display: inline-block;
+    width: 290px;
+    padding: 18px 20px;
+    background-color: #d7083c;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 20px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.button-2:hover {
+    background-color: #a9002c;
+    transform: translateY(3px);
+}
+.page3-grid{
+ animation: movegride 3s;
+}
+@keyframes movegride{
+  from{
+    transform: translateX(100px);
+  }
+  to{
+    transform: translateX(0px);
+  }
+}
+
+.page4-section {
+  background: #4d4d4f;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  min-height: 50vh;
+}
+ 
+.page4-image {
+  flex: 0 0 55%;
+  max-width: 55%;
+  margin-left: -60px;
+}
+ 
+.page4-image img {
+  width: 100%;
+}
+ 
+.page4-content h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+ 
+.page4-content p {
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 420px;
+  margin-bottom: 28px;
+}
+.btn-watch {
+   display: inline-block;
+    width: 200px;
+    padding: 15px 20px;
+    background:transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    box-sizing: border-box;
+  
+}
+
+.button-3:hover {
+    background-color: #3e3e3e;
+    transform: translateY(3px);
+    color: #fff;
+}
+
+.page5-section {
+  background: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 60px;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+ 
+.page5-image {
+  flex: 0 0 45%;
+  max-width: 480px;
+}
+ 
+.page5-image img {
+  width: 100%;
+}
+.page5-image{
+  animation:moveimg 3s;
+}
+@keyframes moveimg {
+  from{
+    transform: translateX(-50px);
+  }
+  to{
+    transform: translateX(0px);
+  }
+  
+}
+ 
+.page5-content {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+ 
+.page5-content .apple-logo {
+  width: 26px;
+  margin: 0 auto 4px auto;
+}
+ 
+.page5-brand {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
+ 
+.page5-content h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+ 
+.page5-content p {
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 480px;
+  margin: 0 auto 30px auto;
+}
+
+.button-watch {
+    display: inline-block;
+    width: 200px;
+    padding: 15px 20px;
+    background:transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    box-sizing: border-box;
+  
+}
+.button-3,.button-4{
+  color: #fff;
+}
+
+.button-4:hover {
+    background-color: #3e3e3e;
+    transform: translateY(3px);
+    color: #dc2d2d;
+}
+
+.page6-section {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+ 
+.page6-top {
+  background: #ffffff;
+  text-align: center;
+  padding: 90px 40px 60px 40px;
+}
+ 
+.page6-top h2 {
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #000000;
+}
+ 
+.page6-top p {
+  font-size: 19px;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+  color: #1d1d1f;
+}
+ 
+.page6-bottom {
+  flex: 1;
+  background: #f5f5f7;
+  display: flex;
+}
+ 
+.page6-bottom img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+}
+ 
+@media (max-width: 1024px) {
+
+    .header {
+        padding: 15px 5%;
+    }
+    .logo img {
+        width: 45px;
+        height: 55px;
+    }
+    .continer {
+        padding: 40px 5%;
+    }
+    .left-content {
+        width: 45%;
+    }
+    .right-content {
+        width: 55%;
+        height: 500px;
+    }
+    .main-heading h1 {
+        font-size: clamp(50px, 7vw, 85px);
+    }
+    .description p {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+    .watch-right {
+        width: 100%;
+        height: auto;
+    }
+    .page2-image {
+        flex: 0 0 52%;
+        max-width: 52%;
+    }
+    .page2-content {
+        padding: 0 25px;
+    }
+    .page2-content h2 {
+        font-size: 28px;
+    }
+    .page3-section {
+        padding: 40px;
+        gap: 25px;
+    }
+    .page3-text {
+        max-width: 45%;
+    }
+    .page3-grid {
+        max-width: 52%;
+    }
+    .page3-text p {
+        font-size: 18px;
+    }
+    .page4-image {
+        flex: 0 0 50%;
+        max-width: 50%;
+        margin-left: 0;
+    }
+    .page4-content {
+        padding: 30px;
+    }
+    .page5-section {
+        padding: 40px;
+    }
+    .page5-image {
+        flex: 0 0 42%;
+    }
+    .page5-content h2 {
+        font-size: 35px;
+    }
+    .page6-top {
+        padding: 70px 30px 50px;
+    }
+    .page6-top h2 {
+        font-size: 38px;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .header {
+        height: 80px;
+        padding: 15px 6%;
+        align-items: center;
+    }
+    .logo img {
+        width: 40px;
+        height: 45px;
+    }
+    .menu {
+        width: 30px;
+        gap: 5px;
+        margin-top: 0;
+    }
+    .menu-line {
+        width: 27px;
+        height: 3px;
+    }
+
+    .continer {
+        min-height: auto;
+        flex-direction: column;
+        padding: 50px 7% 70px;
+        text-align: left;
+    }
+    .left-content {
+        width: 100%;
+    }
+    .main-heading h1 {
+        font-size: clamp(52px, 15vw, 75px);
+        line-height: 1;
+        margin-bottom: 30px;
+    }
+    .description p {
+        font-size: 17px;
+        line-height: 1.6;
+        font-weight: 500;
+    }
+    .button-container {
+        margin-top: 30px;
+    }
+    .watch-button {
+        width: 230px;
+        padding: 15px;
+        font-size: 17px;
+    }
+    .right-content {
+        width: 100%;
+        height: auto;
+        min-height: 350px;
+        margin-top: 30px;
+    }
+    .watch-right {
+        position: relative;
+        width: 100%;
+        height: auto;
+        left: auto;
+        top: auto;
+    }
+    .watch img {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .watch {
+        animation: watchmove-mobile 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes watchmove-mobile {
+        from {
+            transform: translateY(-10px);
+        }
+        to {
+            transform: translateY(10px);
+        }
+    }
+
+    .page2-section {
+        flex-direction: column;
+        min-height: auto;
+        padding: 60px 0;
+    }
+    .page2-image {
+        flex: none;
+        max-width: 100%;
+        width: 100%;
+    }
+    .page2-image img {
+        width: 100%;
+        height: auto;
+    }
+    .page2-content {
+        width: 100%;
+        padding: 45px 25px;
+        text-align: center;
+    }
+    .page2-content .apple-logo {
+        width: 65px;
+    }
+    .page2-content h2 {
+        font-size: 27px;
+    }
+    .page2-content ul {
+        text-align: left;
+        padding-left: 30px;
+    }
+    .page2-content ul li {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .page2-rings {
+        width: 220px;
+        right: -100px;
+    }
+
+    .page3-section {
+        flex-direction: column;
+        min-height: auto;
+        padding: 60px 7%;
+        gap: 40px;
+    }
+    .page3-text {
+        max-width: 100%;
+        width: 100%;
+    }
+    .page3-heading-box {
+        padding: 18px 20px;
+    }
+    .page3-heading-box h2 {
+        font-size: 28px;
+    }
+    .page3-text p {
+        font-size: 17px;
+        line-height: 1.6;
+        letter-spacing: 0;
+    }
+    .page3-grid {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+    .page3-grid img {
+        width: 100%;
+        transform: none;
+    }
+    .button-watch {
+        margin-top: 25px;
+    }
+    .button-2 {
+        width: 220px;
+        padding: 15px;
+        font-size: 17px;
+    }
+
+    .page4-section {
+        flex-direction: column;
+        min-height: auto;
+        padding: 60px 7%;
+        text-align: center;
+    }
+    .page4-image {
+        flex: none;
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+        margin-bottom: 35px;
+    }
+    .page4-image img {
+        width: 100%;
+        max-width: 500px;
+    }
+    .page4-content {
+        width: 100%;
+    }
+    .page4-content h2 {
+        font-size: 32px;
+    }
+    .page4-content p {
+        max-width: 100%;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+    .btn-watch {
+        width: 200px;
+        font-size: 17px;
+    }
+
+    .page5-section {
+        flex-direction: column;
+        min-height: auto;
+        padding: 60px 7%;
+        gap: 35px;
+        text-align: center;
+    }
+    .page5-image {
+        flex: none;
+        width: 100%;
+        max-width: 450px;
+    }
+    .page5-image img {
+        width: 100%;
+    }
+    .page5-content {
+        width: 100%;
+        min-width: 0;
+    }
+    .page5-content h2 {
+        font-size: 32px;
+    }
+    .page5-content p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+    .button-watch {
+        width: 200px;
+        font-size: 17px;
+    }
+
+    .page6-top {
+        padding: 60px 7% 45px;
+    }
+    .page6-top h2 {
+        font-size: 32px;
+    }
+    .page6-top p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+    .page6-bottom {
+        flex-direction: column;
+    }
+    .page6-bottom img {
+        width: 100%;
+        height: auto;
+        min-height: 300px;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 12px 5%;
+    }
+    .main-heading h1 {
+        font-size: 52px;
+    }
+    .description p {
+        font-size: 16px;
+    }
+    .watch-button,
+    .button-2,
+    .btn-watch,
+    .button-watch {
+        width: 100%;
+        max-width: 280px;
+    }
+    .right-content {
+        min-height: 280px;
+    }
+    .page2-content h2 {
+        font-size: 24px;
+    }
+    .page3-heading-box h2 {
+        font-size: 24px;
+    }
+    .page3-grid {
+        grid-template-columns: 1fr;
+    }
+    .page4-content h2 {
+        font-size: 28px;
+    }
+    .page5-content h2 {
+        font-size: 28px;
+    }
+    .page6-top h2 {
+        font-size: 28px;
+    }
+}
